@@ -104,9 +104,8 @@ G F <BR>
 ['0', '1', '2', '3', '4']
 <hr>
 
-<h3> program </h3>
-```
 
+```
 from collections import deque
 from collections import defaultdict
 
@@ -152,10 +151,12 @@ else:
     traversedpath = bfs(graph, start, visited, path)
     print("\nBFS Traversal:", " -> ".join(traversedpath))
 
-    ```
 
-  <h3> output</h3>
-  <img width="677" height="643" alt="image" src="https://github.com/user-attachments/assets/a383e825-606a-4c6b-986e-624fa9f52156" />
+```
+
+
+ <h3> output</h3>
+<img width="677" height="643" alt="image" src="https://github.com/user-attachments/assets/a383e825-606a-4c6b-986e-624fa9f52156" />
 
 <h3>Result:</h3>
 <hr>
